@@ -70,7 +70,7 @@ The system runs on five specialized agents built with the **Microsoft Agent Fram
 
 ```mermaid
 graph TD
-    User([User Prompt: "Plan a 24hr Hackathon for 130 students on the 5th"]) --> Orchestrator
+    User([User Prompt: Plan a 24hr Hackathon for 130 students on the 5th]) --> Orchestrator
     
     subgraph Phase 1: Planning & Constraints
         Orchestrator --> Architect[Architect Agent]
@@ -134,7 +134,7 @@ EventForge-IQ/
 **1. Clone the repository:**
 
 ```bash
-git clone https://github.com/yourusername/EventForge-IQ.git
+git clone https://github.com/wenakanew/EventForge-IQ.git
 cd EventForge-IQ
 
 ```
